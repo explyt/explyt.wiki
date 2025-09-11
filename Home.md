@@ -1,2 +1,2 @@
-Welcome to the explyt-test wiki!
-Here we have documentation and videos demonstrating Explyt Test plugin in action
+Welcome to Explyt wiki!
+Here we have documentation and videos demonstrating Explyt plugin for coding, testing, and debugging in action.
